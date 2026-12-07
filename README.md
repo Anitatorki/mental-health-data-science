@@ -40,18 +40,16 @@ Build a portfolio-quality healthcare and psychology data science workflow from d
 
 ## Status
 
-**Day 11 — Overfitting, Underfitting, and Model Reliability**
+**Day 14 — Feature Scaling and Standardization**
 
-Completed data loading, cleaning, exploratory analysis, descriptive statistics, visualization, correlation, simple and multiple linear regression, and model evaluation.
-
-Day 11 compares a mean baseline, linear regression, and decision trees with different depths. It evaluates training and held-out test MAE/RMSE to help identify underfitting, overfitting, and generalization gaps.
+Completed model reliability, cross-validation, and hyperparameter tuning. Day 14 compares K-nearest-neighbours regression with no scaling, `StandardScaler`, and `MinMaxScaler`. Preprocessing is kept inside a scikit-learn Pipeline to prevent data leakage during cross-validation.
 
 Run the lesson with:
 
 ```bash
-python src/09_model_reliability.py
+python src/12_feature_scaling.py
 ```
 
-The dataset is small and synthetic. Results are for learning only; they do not establish causation or provide clinical conclusions.
+The dataset is synthetic. Results are for learning only; they do not establish causation or provide clinical conclusions.
 
-Next: cross-validation and more reliable model evaluation.
+Next: feature selection and reducing unnecessary predictors.
