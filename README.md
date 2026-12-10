@@ -40,16 +40,16 @@ Build a portfolio-quality healthcare and psychology data science workflow from d
 
 ## Status
 
-**Day 14 — Feature Scaling and Standardization**
+**Day 15 — Feature Selection**
 
-Completed model reliability, cross-validation, and hyperparameter tuning. Day 14 compares K-nearest-neighbours regression with no scaling, `StandardScaler`, and `MinMaxScaler`. Preprocessing is kept inside a scikit-learn Pipeline to prevent data leakage during cross-validation.
+Day 15 introduces univariate feature ranking with `SelectKBest` and `f_regression`. It compares a linear regression model using all predictors with pipelines selecting the top 2, 3, or 4 features. Imputation and feature selection are fitted inside each cross-validation fold to avoid data leakage.
 
 Run the lesson with:
 
 ```bash
-python src/12_feature_scaling.py
+python src/13_feature_selection.py
 ```
 
-The dataset is synthetic. Results are for learning only; they do not establish causation or provide clinical conclusions.
+The dataset is synthetic and contains only 20 rows. Results are for learning the workflow; they are not clinical evidence or conclusions about real people.
 
-Next: feature selection and reducing unnecessary predictors.
+Next: regularization with Ridge and Lasso regression.
